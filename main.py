@@ -8,7 +8,7 @@ Rubric notes: a misheard coffee name becomes a four-minute
 borrowed life, and "his simpler life" lands the envy without
 explaining it. The excuse admits lateness while confessing the
 real crime: not wanting to come back. Revision kept the
-winner text unchanged.
+winner text unchanged; one sentence, semicolon intact.
 """
 
 import os
